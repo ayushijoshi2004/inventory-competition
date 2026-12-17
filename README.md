@@ -49,4 +49,4 @@ This writes a new 180-row CSV in `new_runs/`. For a different market, substitute
 
 ## Software
 
-The simulator and analysis use Python, NumPy and Matplotlib. The recorded model decisions used Qwen2.5 3B through Ollama. ChatGPT and Codex assisted with the project. All customer counts are simulated.
+The simulator and analysis use Python, NumPy and Matplotlib. The recorded model decisions used Qwen2.5 3B through Ollama. All customer counts are simulated.
