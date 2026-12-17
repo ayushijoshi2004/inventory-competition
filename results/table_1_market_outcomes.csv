@@ -1,0 +1,5 @@
+policy,seeds,mean_market_profit,mean_profit_per_seller,spike_fill_pct,mae_units,mean_terminal_units
+Target stock,10,19573.05,6524.35,44.14,,125.8
+Direct Qwen,10,22220.24,7406.75,86.29,,1123.2
+Hybrid Qwen,10,24100.94,8033.65,86.16,9.63,310.6
+Statistical,10,24566.74,8188.91,86.72,6.53,188.3

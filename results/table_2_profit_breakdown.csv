@@ -1,0 +1,5 @@
+component,mean_change,units,dollars_per_unit,mean_profit_effect
+Sales,-1.40,units sold,8,-11.20
+Unsold units,-812.60,terminal units,-2,1625.20
+Holding costs,266.70,dollars saved,1,266.70
+Net change,,,,1880.70

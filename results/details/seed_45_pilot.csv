@@ -1,0 +1,4 @@
+run_id,seller_1_profit,market_profit,seller_change,rivals_change,market_change
+main_direct_45,6971.9,21641.4,0.0,0.0,0.0
+direct_rivals_45_seller_1,7638.7,20572.0,666.8,-1736.2,-1069.4
+main_hybrid_45,7506.9,23447.4,535.0,1271.0,1806.0

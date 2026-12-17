@@ -1,0 +1,21 @@
+comparison,measure,seeds,mean_change,lower_95,upper_95,positive_seeds
+Hybrid Qwen minus Direct Qwen,market_profit,10,1880.7,1697.77,2082.08,10
+Hybrid Qwen minus Direct Qwen,spike_fill_pct,10,-0.129564,-0.805796,0.507195,1
+Hybrid Qwen minus Direct Qwen,post_surge_holding_cost,10,-266.84,-326.86,-212.8,0
+Hybrid Qwen minus Direct Qwen,holding_cost,10,-266.7,-327.24,-212.11,0
+Hybrid Qwen minus Direct Qwen,terminal_units,10,-812.6,-884.4,-751.1,0
+Hybrid Qwen minus Direct Qwen,units_sold,10,-1.4,-8.4,5.3,2
+Hybrid Qwen minus Target stock,market_profit,10,4527.89,3873.91,5100.97,10
+Hybrid Qwen minus Target stock,spike_fill_pct,10,42.018189,34.80471,49.368184,10
+Statistical minus Hybrid Qwen,market_profit,10,465.8,219.1,721.5,9
+Statistical minus Hybrid Qwen,spike_fill_pct,10,0.563953,0.0,1.186294,3
+Statistical minus Hybrid Qwen,mae,10,-3.098796,-4.162926,-2.105574,0
+"Statistical minus Statistical, full supply assumed",market_profit,10,1166.71,846.64,1477.96,10
+"Statistical minus Statistical, full supply assumed",spike_fill_pct,10,14.464832,11.908817,17.143393,10
+"Statistical minus Statistical, full supply assumed",spike_lost_units,10,-228.1,-259.4,-196.8,0
+Direct Qwen switch under proportional,seller_profit,3,-3439.933333,-3887.633333,-2643.966667,0
+Direct Qwen switch under equal,seller_profit,3,-1407.466667,-2268.833333,-529.133333,0
+Adaptive Qwen switch under proportional,seller_profit,3,-3764.233333,-3951.966667,-3615.333333,0
+Adaptive Qwen switch under equal,seller_profit,3,-1189.244444,-1889.333333,-529.133333,0
+Hybrid Qwen switch under proportional,seller_profit,3,-145.733333,-287.7,55.466667,1
+Hybrid Qwen switch under equal,seller_profit,3,-298.844444,-739.0,109.233333,1
